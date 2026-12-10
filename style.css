@@ -87,7 +87,7 @@ dd { font-size: .92rem; }
 .more { margin-top: 20px; border-top: 1px solid var(--line); }
 .more div { display: grid; grid-template-columns: 220px 1fr; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--line); }
 
-.projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 .project { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); transition: border-color .3s, translate .3s; }
 .project:hover { border-color: var(--cyan); translate: 0 -6px; }
 .project.featured { border-top: 2px solid var(--orange); }
@@ -142,6 +142,13 @@ textarea { resize: vertical; }
 .js .reveal { opacity: 0; transform: translateY(28px); }
 .js .reveal.in { opacity: 1; transform: none; transition: opacity .7s, transform .7s, border-color .3s, translate .3s; }
 
+.sub-head { margin: 48px 0 18px; }
+.edu { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.edu li { display: grid; border-left: 2px solid var(--orange); background: var(--graphite); padding: 18px 22px; color: var(--muted); }
+.edu span { font: .75rem var(--display); letter-spacing: .18em; color: var(--cyan); }
+.edu b { color: var(--text); font-family: var(--display); }
+.mail { margin-top: 18px; color: var(--muted); overflow-wrap: anywhere; }
+
 @media (max-width: 1000px) {
   .menu { display: block; }
   nav { position: absolute; top: 67px; left: 0; right: 0; background: var(--bg); border-bottom: 1px solid var(--line); padding: 8px 20px 18px; visibility: hidden; opacity: 0; transition: opacity .25s, visibility .25s; max-height: calc(100svh - 68px); overflow-y: auto; }
@@ -158,7 +165,7 @@ textarea { resize: vertical; }
   .beyond { margin-top: 84px; padding: 70px 0; }
 }
 @media (max-width: 520px) {
-  .row, .more div { grid-template-columns: 1fr; gap: 6px; }
+  .edu, .row, .more div { grid-template-columns: 1fr; gap: 6px; }
   .more div { gap: 4px; }
   .panel { padding: 22px; }
 }
